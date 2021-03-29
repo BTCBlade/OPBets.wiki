@@ -23,5 +23,7 @@
   * Adding a wager to a prediction pair will be charged less than removing liquidity
 
 * Stretch Goals
-# 6. Messaging
-# 7. Social-Linking/Following
+# 6. Results Verification
+  * Settle matched wagers after event prediction is over
+# 7. Messaging
+# 8. Social-Linking/Following
