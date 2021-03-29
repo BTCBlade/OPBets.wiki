@@ -1,8 +1,8 @@
 User-facing routes
-* [`/users/login`](https://github.com/zduvall/GoodTrees/wiki/Frontend-Routes#login)
-* [`/users/logout`](https://github.com/zduvall/GoodTrees/wiki/Frontend-Routes#logout)
-* [`/users/signup`](https://github.com/zduvall/GoodTrees/wiki/Frontend-Routes#signup)
-* [`/users/:id`](https://github.com/zduvall/GoodTrees/wiki/Frontend-Routes#usersid)
+* [`/users/login`](https://github.com/BTCBlade/opbets/wiki/Frontend-Routes#login)
+* [`/users/logout`](https://github.com/BTCBlade/opbets/wiki/Frontend-Routes#logout)
+* [`/users/signup`](https://github.com/BTCBlade/opbets/wiki/Frontend-Routes#signup)
+* [`/users/:id`](https://github.com/BTCBlade/opbets/wiki/Frontend-Routes#usersid)
 
 ## `/users/login`
 Login Page
