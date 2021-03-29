@@ -1,6 +1,6 @@
-# **Welcome to the [GoodTrees](http://opbets.herokuapp.com/) wiki!**
+# **Welcome to the [OPBets](http://opbets.herokuapp.com/) wiki!**
 
-[OP Bets](http://opbets.herokuapp.com/) is an application that acts as an escrow for people looking to wager on esports events all over the world with a social focus.
+[OPBets](http://opbets.herokuapp.com/) is an application that acts as an escrow for people looking to wager on esports events all over the world with a social focus.
 
 ## [Feature List](https://github.com/btcblade/opbets/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
