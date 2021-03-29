@@ -5,11 +5,15 @@
 * Users can login, sign up, logout
 * Users can't use certain features without logging in 
 
-# 3. Esports Events Odds Display 
+# 3. Dashboard
+* Users can see all wagers 
+* Users can see account balance and history
+
+# 4. Esports Events Odds Display 
 * Users can browse all esports events 
 * Users can filter/search for specific events
 
-# 4. Wager Matching
+# 5. Wager Matching
 * Users can place a wager on a particular prediction
   * The wager will float with up to the minute market odds
   * The wager can be partially matched
@@ -17,10 +21,6 @@
 * Users can remove liquidity from a particular prediction pair
 * Users will be incentivized to provide liquidity
   * Adding a wager to a prediction pair will be charged less than removing liquidity
-
-# 5. Dashboard
-* Users can see all wagers 
-* Users can see account balance and history
 
 * Stretch Goals
 # 6. Messaging
