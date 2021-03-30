@@ -1,6 +1,6 @@
 Schema for PostgresQL using Sequelize ORM
 
-![OPBets Database Schema](https://drive.google.com/uc?export=view&id=1KvOEKGDM1-YjmKyA9MeosDAZRnI1u2Op)
+![OPBets Database Schema](https://drive.google.com/uc?export=view&id=1qfQv8WYh3O5pwvBQPBbhC70XAMvLWc1r)
 
 ## Users
 
