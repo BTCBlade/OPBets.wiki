@@ -57,7 +57,7 @@ Schema for PostgresQL using Sequelize ORM
 | createdAt      | datetime       | not null                           |
 | updatedAt      | datetime       | not null                           |
 
-##EventPredictions
+## EventPredictions
 | Attribute Name | Attribute Type |             Constraints            |
 |:--------------:|:--------------:|:----------------------------------:|
 | id             | int            | not null, primary key              |
